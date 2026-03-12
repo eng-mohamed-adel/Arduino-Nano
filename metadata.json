@@ -1,0 +1,5 @@
+{
+  "name": "Embedded EG - Arduino Nano Space Explorer",
+  "description": "An interactive 3D educational website about the Arduino Nano with a futuristic space theme.",
+  "requestFramePermissions": []
+}
